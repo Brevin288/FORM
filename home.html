@@ -1,0 +1,156 @@
+
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starehe Boys Centre Admission Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Page 1: Welcome & History -->
+<div class="page" id="page1">
+    <div class="background">
+        <img src="images/starehe_logo.png" alt="Starehe Boys Logo">
+    </div>
+    <h1>STAREHE BOYS CENTRE AND SCHOOL</h1>
+    <h2>ADMISSION APPLICATION FORM</h2>
+    <p class="motto">Natulenge Juu</p>
+    <p class="history">
+        Founded in 1959, Starehe Boys Centre provides education for bright but needy boys in Kenya.
+        Its mission is to nurture academic excellence, discipline, leadership, and social responsibility.
+        Starehe has produced leaders in various fields and remains committed to giving equal educational opportunities to deserving students.
+    </p>
+</div>
+
+<!-- Page 2: Personal Information -->
+<div class="page" id="page2">
+    <h2>Personal Information</h2>
+    <form>
+        <label>Full Name:</label>
+        <input type="text" required>
+        
+        <label>Date of Birth:</label>
+        <input type="date" required>
+        
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female
+        
+        <label>Nationality:</label>
+        <input type="text" required>
+        
+        <label>Phone Number:</label>
+        <input type="tel" required>
+        
+        <label>Email Address:</label>
+        <input type="email" required>
+        
+        <label>Address:</label>
+        <textarea required></textarea>
+        
+        <button type="submit">Next</button>
+    </form>
+</div>
+
+<!-- Page 3: Parent / Guardian Information -->
+<div class="page" id="page3">
+    <h2>Parent / Guardian Information</h2>
+    <form>
+        <label>Father's Name:</label>
+        <input type="text" required>
+        
+        <label>Mother's Name:</label>
+        <input type="text" required>
+        
+        <label>Status:</label>
+        <input type="radio" name="parentsStatus" value="bothAlive" required> Both Alive
+        <input type="radio" name="parentsStatus" value="fatherDeceased"> Father Deceased
+        <input type="radio" name="parentsStatus" value="motherDeceased"> Mother Deceased
+        <input type="radio" name="parentsStatus" value="bothDeceased"> Both Deceased
+        
+        <label>Contact Phone:</label>
+        <input type="tel" required>
+        
+        <label>Occupation:</label>
+        <input type="text">
+        
+        <button type="submit">Next</button>
+    </form>
+</div>
+
+<!-- Page 4: Academic Background -->
+<div class="page" id="page4">
+    <h2>Academic Background</h2>
+    <form>
+        <label>Current / Previous School:</label>
+        <input type="text" required>
+        
+        <label>Grade / Level Completed:</label>
+        <input type="text" required>
+        
+        <label>Favorite Subjects:</label>
+        <input type="checkbox" name="subject" value="Math"> Math
+        <input type="checkbox" name="subject" value="Science"> Science
+        <input type="checkbox" name="subject" value="English"> English
+        
+        <label>Achievements / Awards:</label>
+        <textarea></textarea>
+        
+        <button type="submit">Next</button>
+    </form>
+</div>
+
+<!-- Page 5: Financial Status -->
+<div class="page" id="page5">
+    <h2>Financial Status</h2>
+    <form>
+        <label>Family Income Range:</label>
+        <input type="radio" name="income" value="below50"> Below Ksh 50,000
+        <input type="radio" name="income" value="50to100"> Ksh 50,000–100,000
+        <input type="radio" name="income" value="above100"> Above Ksh 100,000
+        
+        <label>Financial Support:</label>
+        <input type="radio" name="support" value="yes"> Yes
+        <input type="radio" name="support" value="no"> No
+        
+        <label>Additional Comments:</label>
+        <textarea></textarea>
+        
+        <button type="submit">Next</button>
+    </form>
+</div>
+
+<!-- Page 6: Health & Discipline -->
+<div class="page" id="page6">
+    <h2>Health & Discipline</h2>
+    <form>
+        <label>Medical History:</label>
+        <textarea></textarea>
+        
+        <label>Allergies:</label>
+        <textarea></textarea>
+        
+        <label>Behavior / Discipline Comments:</label>
+        <textarea></textarea>
+        
+        <button type="submit">Next</button>
+    </form>
+</div>
+
+<!-- Page 7: Reason & Declaration -->
+<div class="page" id="page7">
+    <h2>Reason to Join & Declaration</h2>
+    <form>
+        <label>Reason for Joining Starehe:</label>
+        <textarea required></textarea>
+        
+        <input type="checkbox" required> I certify that all information is correct.
+        
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
